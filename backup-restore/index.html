@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FinTrack Backup and Restore: JSON and Google Drive Guide</title><meta name="description" content="Back up FinTrack with JSON export or optional manual Google Drive backup, and restore on another device. What is stored, and what is not live sync.">
+<link rel="canonical" href="https://phpflux.com/fintrack/">
+<meta property="og:title" content="FinTrack Backup and Restore: JSON and Google Drive Guide"><meta property="og:description" content="Back up FinTrack with JSON export or optional manual Google Drive backup, and restore on another device. What is stored, and what is not live sync.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://phpflux.com/fintrack/">
+<meta property="og:image" content="https://phpflux.com/fintrack/screenshots/v2-dashboard-light.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/logo.png"><link rel="stylesheet" href="../assets/style.css">
+</head><body>
+<header><div class="wrap"><img src="../assets/logo.png" alt="FinTrack logo"><a class="brand" href="../">FinTrack Docs</a>
+<nav><a href="../install/">Install</a><a href="../backup-restore/">Backup</a><a href="../privacy/">Privacy</a><a href="../faq/">FAQ</a><a href="../changelog/">Changelog</a></nav></div></header>
+<main><div class="wrap">
+<h1>Backup and Restore</h1><p class="lead">Your data lives on your device, so backups are your safety net.</p>
+<h2>JSON export and import</h2><p>Export all data as JSON from Settings, and import it on another device. Legacy V1/V5 JSON import is supported.</p>
+<h2>Google Drive backup</h2><p>Optional and manual. FinTrack uses the restricted <code>drive.file</code> scope and writes <code>fintrack_v2_backup.json</code> to your own Drive. Restore replaces that device's data after confirmation. It is backup and restore, not live sync, and the Drive file is not encrypted by FinTrack. A reminder appears when your last backup is 7 or more days old.</p>
+<h2>Daily snapshots</h2><p>Automatic daily emergency snapshots are kept on the same device. They help after a glitch, not after device loss.</p>
+<p class="note">Local storage alone does not protect against a lost or replaced device, or cleared browser data without exports/backups.</p>
+
+<p><a class="cta" href="https://fintrack.phpflux.com/">Try FinTrack free</a> <a class="cta2" href="https://phpflux.com/fintrack/">Product page</a></p>
+</div></main>
+<footer><div class="wrap">FinTrack is a free offline budget app by <a href="https://phpflux.com/">PHPFlux</a>, an independent developer. No account, no bank login, no subscription. Projections and insights are estimates, not financial or tax advice. <a href="https://phpflux.com/fintrack/">phpflux.com/fintrack</a> · <a href="https://fintrack.phpflux.com/">Open the app</a></div></footer>
+</body></html>
